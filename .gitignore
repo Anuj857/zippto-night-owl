@@ -1,0 +1,7 @@
+﻿data/
+outputs/*.duckdb
+outputs/*.parquet
+__pycache__/
+*.pyc
+.env
+.DS_Store
