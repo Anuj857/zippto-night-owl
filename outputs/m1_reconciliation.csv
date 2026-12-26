@@ -1,0 +1,6 @@
+step,row_count
+1_raw_orders_total,340249
+2_refund_rows_separated,10128
+3_clean_delivered_all_16w,316981
+4_clean_delivered_since_launch,173726
+5_clean_delivered_night_since_launch,29343
